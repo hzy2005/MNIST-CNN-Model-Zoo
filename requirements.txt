@@ -1,0 +1,23 @@
+# 深度学习框架
+tensorflow>=2.0.0
+keras>=2.3.0
+
+# 数值计算
+numpy>=1.18.0
+
+# 数据可视化
+matplotlib>=3.1.0
+
+# 图像处理
+pillow>=7.0.0
+
+# 机器学习工具
+scikit-learn>=0.22.0
+
+# 可选：用于绘制模型架构图
+pydot>=1.4.1
+graphviz>=0.14
+
+# 可选：Jupyter notebook支持
+jupyter>=1.0.0
+ipython>=7.0.0
