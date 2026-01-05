@@ -14,10 +14,10 @@ pillow>=7.0.0
 # 机器学习工具
 scikit-learn>=0.22.0
 
-# 可选：用于绘制模型架构图
+# 用于绘制模型架构图
 pydot>=1.4.1
 graphviz>=0.14
 
-# 可选：Jupyter notebook支持
+# Jupyter notebook支持
 jupyter>=1.0.0
 ipython>=7.0.0
